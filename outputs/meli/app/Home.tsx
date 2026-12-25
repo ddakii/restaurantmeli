@@ -19,7 +19,7 @@ import {
   MapPin,
 } from "lucide-react";
 import Image from "next/image";
-import { Config, price, days } from "../lib/defaults";
+import { Config, defaults, price, days } from "../lib/defaults";
 import { Nav, Reserve, links } from "./Nav";
 import Booking from "./Booking";
 const slides = ["/6.webp", "/7.webp", "/3.webp"];
@@ -175,6 +175,9 @@ export default function Home({ c, today }: { c: Config; today: string }) {
     .flatMap((x) => x.items)
     .filter((x) => x.available && x.signature);
   const address = encodeURIComponent(c.address);
+  const mapsLink = c.address === defaults.address
+    ? "https://maps.app.goo.gl/NAbFKA76KS65LLkJA?g_st=ic"
+    : "https://www.google.com/maps/dir/?api=1&destination=" + address;
   return (
     <>
       <Nav phone={c.phone} />
@@ -276,13 +279,9 @@ export default function Home({ c, today }: { c: Config; today: string }) {
         <div>
           <h3>Kontakti</h3>
           {c.address && (
-            <a
-              href={
-                "https://www.google.com/maps/dir/?api=1&destination=" + address
-              }
-            >
-              <MapPin size={18} />
-              {c.address}
+            <a href={mapsLink}>
+              <MapPin size={18} aria-hidden="true" />
+              <span>{c.address}<br />Hapeni në Google Maps</span>
             </a>
           )}
           {c.phone && <a href={"tel:" + c.phone}>{c.phone}</a>}

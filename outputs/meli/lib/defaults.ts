@@ -76,8 +76,8 @@ export const days = [
 ];
 export const defaults = {
   name: "Restaurant Meli",
-  address: "",
-  phone: "",
+  address: "R58C+V64, Shakovicë 11050",
+  phone: "+38346121211",
   email: "",
   instagram: "",
   facebook: "",

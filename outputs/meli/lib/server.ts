@@ -11,7 +11,12 @@ export const base = process.env.SITE_URL || "http://localhost:3000";
 export async function site() {
   if (!process.env.DATABASE_URL) return defaults;
   const row = await db.site.findUniqueOrThrow({ where: { id: 1 } });
-  return row.data as unknown as Config;
+  const config = row.data as unknown as Config;
+  return {
+    ...config,
+    address: config.address?.trim() || defaults.address,
+    phone: config.phone?.trim() || defaults.phone,
+  };
 }
 export const key = () => new TextEncoder().encode(process.env.SESSION_SECRET);
 export async function admin() {
