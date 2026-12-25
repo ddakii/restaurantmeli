@@ -1,0 +1,1 @@
+C:/Users/hello/Documents/Codex/2026-12-24/new-chat-3/work/node_modules/@embedded-postgres/windows-x64/native/bin/postgres.exe "-D" "testdb" "-p" "55322" "-h" "127.0.0.1"

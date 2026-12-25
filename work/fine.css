@@ -1,0 +1,77 @@
+.carte{
+--cream:#fcf8ef;--claret:#600e20;--brass:#b69458;--stroke:#c5a46d80;
+background-color:var(--cream);color:#241918;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.83' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23745522' filter='url(%23n)' opacity='.058' d='M0 0h160v160H0z'/%3E%3C/svg%3E");
+}
+.carte .cover{position:relative;isolation:isolate;align-items:center;justify-content:center;text-align:center;background:#4e0711 url('/tavolina.webp') center 49%/cover no-repeat;padding:0;height:clamp(305px,28.5vw,535px);border-bottom:1px solid #d4ad69}
+body:has(header) .carte{padding-top:var(--bar)}
+.carte .cover:before{content:'';position:absolute;inset:14px;pointer-events:none;z-index:-1;border:1px solid #e7c18880;outline:1px solid #e7c18846;outline-offset:4px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.carte .cover>div{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(13px,1.3vw,24px)}
+.carte .cover>div:after{content:'';display:block;width:clamp(155px,15vw,290px);height:clamp(25px,2.5vw,56px);background:FLOURISH center / contain no-repeat}
+.carte .cover .kicker{display:flex;align-items:center;justify-content:center;gap:15px;color:#ffdda1;font:600 clamp(12px,1vw,18px)/1.2 Manrope;letter-spacing:.34em;text-transform:uppercase;text-indent:.34em;text-shadow:0 2px 10px #380208}
+.carte .cover .kicker:before,.carte .cover .kicker:after{content:'';width:6px;height:6px;transform:rotate(45deg);background:#e6c186}
+.carte .cover h1{font:italic 500 clamp(100px,10.9vw,206px)/.93 var(--serif);color:#fff5df;margin:0 .11em .08em 0;letter-spacing:-.055em;text-shadow:1px 5px 26px #25060699}
+.carte .cover .qrbutton{position:absolute;right:3vw;bottom:32px;background:#31060cd9;color:#fff8e8}
+.carte .ribbon{gap:0;justify-content:safe center;padding-inline:3vw;background:#440a15;box-shadow:inset 0 -3px 0 #371019, inset 0 -4px 0 #ae84445c}
+.carte .ribbon a{font:500 clamp(17px,1.33vw,25px)/1.12 var(--serif);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;position:relative;color:#fff5df;min-width:max-content;padding:18px clamp(16px,2vw,46px) 19px;border:none;transition:background .4s,color .4s}
+.carte .ribbon a+a:after{content:'';height:34px;position:absolute;left:0;top:calc(50% - 17px);width:1px;background:linear-gradient(transparent,#d6b27880,transparent)}
+.carte .ribbon a:before{content:'';height:29px;width:31px;background:#efd09b;mask-size:contain;mask-position:center;mask-repeat:no-repeat;transition:transform .35s}
+.carte .ribbon a:hover:before{transform:translateY(-3px)}
+.carte .ribbon a.chosen,.carte .ribbon a:hover{background:#7a203078;color:#ffe5b5;box-shadow:inset 0 -3px 0 #d2aa6a}
+.carte .pages{position:relative}
+.carte .searchrow{margin:0;padding:clamp(20px,2.4vw,46px) 0 0}
+.carte .searchrow label{max-width:265px;gap:10px;border-bottom:1px solid var(--stroke);color:var(--claret);padding:0}
+.carte .searchrow label:not(:has(svg)):before{content:'';flex:none;width:18px;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23600e20' stroke-width='1.6'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15l7 7'/%3E%3C/svg%3E") center/contain}
+.carte .searchrow input{padding:10px 0;font-size:15px}
+.carte .searchrow input::placeholder{color:#6a554a}
+.carte .searchrow a{color:#775f4d;font-size:14px}
+.carte .course{scroll-margin-top:116px;padding-bottom:56px}
+.carte .course h2{font:italic 500 clamp(55px,5.5vw,100px)/1.13 var(--serif);letter-spacing:-.045em;color:var(--claret);text-align:center;justify-content:center;gap:24px;margin:10px 0 13px}
+.carte .course h2:before,.carte .course h2:after{content:'';display:block;flex:1;height:12px;background:linear-gradient(var(--brass),var(--brass)) center left/calc(100% - 15px) 1px no-repeat,linear-gradient(var(--brass),var(--brass)) center right / 8px 8px no-repeat;clip-path:polygon(0 46%,calc(100% - 12px) 46%,calc(100% - 5px) 2%,100% 50%,calc(100% - 5px) 98%,calc(100% - 12px) 54%,0 54%)}
+.carte .course h2:after{transform:scaleX(-1)}
+.carte .course sup{display:none}
+.carte .plates{column-gap:6vw}
+.carte .plates article{gap:clamp(18px,2vw,36px);padding:clamp(24px,2.3vw,40px) 0;align-items:center;border-color:#bd99584d}
+.carte .plates figure{width:clamp(145px,12vw,214px);aspect-ratio:1;border-radius:50%;outline:1px solid #c9ac78;outline-offset:4px;box-shadow:0 6px 18px #41150421;background:#f5ecdb;margin-inline:5px}
+.carte .plates figure img{border-radius:50%;height:100%;width:100%;object-fit:cover}
+.carte .plates h3{font:500 clamp(31px,2.5vw,47px)/1.02 var(--serif);color:#42111b;letter-spacing:-.027em}
+.carte .plates p{font:400 16px/1.6 Manrope;color:#58483f;margin:10px 0}
+.carte .plates strong{font:600 16px/1.4 Manrope;display:inline-flex;gap:10px;align-items:center;color:var(--claret);font-variant-numeric:tabular-nums}
+.carte .plates strong:before{content:'';width:24px;height:1px;background:var(--brass)}
+.carte footer{background:#430915;color:#fff4de;text-align:center;border-top:3px double var(--brass)}
+.carte footer b{font-size:35px}
+.carte footer a{padding:12px 10px}
+@media(min-width:1100px){.searchrow+#empty+.course#m0 h2,.searchrow+.course#m0 h2{margin-top:-35px}.carte .searchrow{position:relative;z-index:1;pointer-events:none}.carte .searchrow>*{pointer-events:auto}.carte .searchrow~.course:first-of-type h2:after,.carte .searchrow~.course:first-of-type h2:before{max-width:6vw}}
+@media(max-width:950px){
+.carte .cover{height:clamp(228px,33.33vw,305px)}
+.carte .ribbon a{font-size:17px;padding:13px 17px 15px;gap:5px}
+.carte .ribbon a:before{height:24px}
+.carte .ribbon{padding-inline:0}
+.carte .plates figure{width:clamp(126px,23vw,174px)}
+.carte .course{scroll-margin-top:90px;padding-bottom:38px}
+.carte .cover .qrbutton{right:20px;bottom:21px;font-size:12px;padding:9px 12px}
+}
+@media(max-width:680px){
+.carte .cover{height:clamp(184px,47vw,250px);background-size:116% 100%}
+.carte .cover:before{inset:8px;outline-offset:2px}
+.carte .cover h1{font-size:clamp(68px,17.5vw,108px)}
+.carte .cover .kicker{font-size:10px;gap:8px;letter-spacing:.23em}
+.carte .cover .kicker:before,.carte .cover .kicker:after{width:4px;height:4px}
+.carte .cover>div:after{width:122px;height:20px}
+.carte .cover>div{gap:10px}
+.carte .searchrow{padding-top:14px}
+.carte .searchrow label{width:55%}
+.carte .searchrow a{font-size:12px}
+.carte .searchrow input{font-size:16px}
+.carte .course h2{font-size:clamp(40px,11.7vw,60px);gap:12px;margin:22px 0 0;text-wrap:balance}
+.carte .plates article{gap:17px;padding:23px 0}
+.carte .plates figure{width:clamp(92px,27vw,142px);outline-offset:3px}
+.carte .plates h3{font-size:clamp(26px,6.85vw,32px)}
+.carte .plates p{font-size:15px;line-height:1.48;margin:7px 0}
+.carte .plates strong{font-size:15px}
+.carte .course{padding-bottom:22px}
+.carte .cover .qrbutton{font-size:0;gap:0;padding:9px;bottom:14px;right:14px}
+}
+@media(max-width:365px){.carte .plates article{gap:12px}.carte .searchrow a{font-size:11px}.carte .searchrow input{font-size:14px}}
+
+

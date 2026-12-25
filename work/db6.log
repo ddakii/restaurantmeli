@@ -1,0 +1,22 @@
+Prisma schema loaded from prisma\schema.prisma
+Datasource "db": PostgreSQL database "postgres", schema "visual6" at "127.0.0.1:55322"
+
+1 migration found in prisma/migrations
+
+Applying migration `001_init`
+
+The following migration(s) have been applied:
+
+migrations/
+  └─ 001_init/
+    └─ migration.sql
+      
+All migrations have been successfully applied.
+
+> meli@1.0.0 seed
+> node --experimental-strip-types seed.mjs
+
+(node:1688) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/hello/Documents/Codex/2026-12-24/new-chat-3/outputs/meli/lib/defaults.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to C:\Users\hello\Documents\Codex\2026-12-24\new-chat-3\outputs\meli\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)

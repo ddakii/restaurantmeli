@@ -1,0 +1,19 @@
+home 1440 [ 1440, 78, 3, 0 ]
+home 390 [ 390, 68, 3, 0 ]
+home 375 [ 375, 68, 3, 0 ]
+home 430 [ 430, 68, 3, 0 ]
+home 768 [ 768, 68, 3, 0 ]
+home 1024 [ 1024, 78, 3, 0 ]
+home 1920 [ 1920, 78, 3, 0 ]
+menu 1440 [ 1440, 50 ]
+menu 390 [ 390, 50 ]
+menu 375 [ 375, 50 ]
+menu 430 [ 430, 50 ]
+menu 768 [ 768, 50 ]
+menu 1024 [ 1024, 50 ]
+menu 1920 [ 1920, 50 ]
+decoded http://192.168.0.20:3125/menyja
+search 1
+lan Menyja · Restaurant Meli 50 solid readonly
+admin access via LAN 404
+images 50
