@@ -75,7 +75,7 @@ function Hero() {
         <h1>
           Shije që mbetet
           <br />
-          <em>në kujtesë.</em>
+          <em>në kujtesë..</em>
         </h1>
         <div className="engraving" aria-hidden="true" />
         <p>
